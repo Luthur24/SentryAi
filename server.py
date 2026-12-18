@@ -100,7 +100,7 @@ APP_VERSION = os.environ.get("APP_VERSION", "multimodel-branded-2026-09-17")
 
 DATABASE_URL = os.environ.get(
     "DATABASE_URL",
-    "postgres://avnadmin:AVNS_q_zR9FvhvJHJGbiL0zp@pg-235735e2-ub7499710-7253.j.aivencloud.com:11602/defaultdb?sslmode=require",
+    "postgresql://neondb_owner:npg_96uaFNzMpyPB@ep-jolly-salad-bhbu6pao-pooler.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
 )
 
 JWT_SECRET = "21c8524d2320d22706fb366fc6ca9037050cdfda26c104ac0ecfa0215bebda7c"
